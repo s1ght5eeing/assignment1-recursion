@@ -1,18 +1,10 @@
 import java.util.Scanner;
 
-/**
- * Task 5. Checking the work done by hand (run it only AFTER doing the trace on paper).
- *
- * Input:  x v    (example: 2112 2)
- * 1) prints the call stack of digitSum(x, 10) from Task 1: every call and every return
- * 2) prints the output of mystery(v + 3)
- */
 public class Task5 {
 
     static long traceCalls = 0;
     static long mysteryCalls = 0;
 
-    /** Same logic as Task1.digitSum, but prints when a call starts and when it returns. */
     static long digitSumTraced(long n, long base, int depth) {
         traceCalls++;
         String indent = "    ".repeat(depth);
@@ -28,7 +20,6 @@ public class Task5 {
         return result;
     }
 
-    /** The function from the assignment. */
     static void mystery(int n) {
         mysteryCalls++;
         if (n <= 0) return;
